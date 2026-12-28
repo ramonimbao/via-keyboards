@@ -1,0 +1,128 @@
+{
+  "name": "EC75LHNP",
+  "vendorId": "0x762f",
+  "productId": "0xec69",
+  "menus": [
+    "qmk_rgb_matrix",
+    {
+      "label": "EC Tools",
+      "content": [
+        {
+          "label": "Actuation",
+          "content": [
+            {
+              "label": "Mode",
+              "type": "dropdown",
+              "options": ["APC", "Rapid Trigger"],
+              "content": ["id_actuation_mode", 0, 1]
+            },
+            {
+              "showIf": "{id_actuation_mode} == 0",
+              "content": [
+                {
+                  "label": "Actuation Level (0% | 100%)",
+                  "type": "range",
+                  "options": [1, 1023],
+                  "content": ["id_mode_0_actuation_threshold", 0, 2]
+                },
+                {
+                  "label": "Release Level (0% | 100%, ALWAYS < Actuation Level)",
+                  "type": "range",
+                  "options": [1, 1023],
+                  "content": ["id_mode_0_release_threshold", 0, 3]
+                },
+                {
+                  "label": "Apply & save changes",
+                  "type": "button",
+                  "options": [0],
+                  "content": ["id_save_threshold_data", 0, 4]
+                }
+              ]
+            },
+            {
+              "showIf": "{id_actuation_mode} == 1",
+              "content": [
+                {
+                  "label": "Initial Deadzone Offset (0% | 100%)",
+                  "type": "range",
+                  "options": [1, 1023],
+                  "content": ["id_mode_1_initial_deadzone_offset", 0, 5]
+                },
+                {
+                  "label": "Actuation Offset (1-255)",
+                  "type": "range",
+                  "options": [1, 255],
+                  "content": ["id_mode_1_actuation_offset", 0, 6]
+                },
+                {
+                  "label": "Release Offset (1-255)",
+                  "type": "range",
+                  "options": [1, 255],
+                  "content": ["id_mode_1_release_offset", 0, 7]
+                },
+                {
+                  "label": "Apply & save changes",
+                  "type": "button",
+                  "options": [1],
+                  "content": ["id_save_threshold_data", 0, 4]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Calibration",
+          "content": [
+            {
+              "label": "Bottoming Calibration",
+              "type": "toggle",
+              "content": ["id_bottoming_calibration", 0, 8]
+            },
+            {
+              "label": "Noise Floor Calibration (DO NOT PRESS ANY KEY WHILE CLICKING)",
+              "type": "button",
+              "options": [0],
+              "content": ["id_noise_floor_calibration", 0, 9]
+            },
+            {
+              "label": "Show Calibration Data",
+              "type": "button",
+              "options": [0],
+              "content": ["id_show_calibration_data", 0, 10]
+            },
+            {
+              "label": "Clear Bottoming Calibration Data",
+              "type": "button",
+              "options": [0],
+              "content": ["id_clear_bottoming_calibration_data", 0, 11]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "matrix": {"rows": 7, "cols": 16},
+  "layouts": {
+    "keymap": [
+      [{"c":"#777777"},"0,0\n\n\n0,0","6,0\n\n\n0,0","0,1\n\n\n0,0","6,1\n\n\n0,0",{"x":0.25},"6,2",{"x":0.25,"c":"#aaaaaa"},"0,2","0,3","0,4","0,5",{"x":0.25},"0,6","0,7","0,8","0,9",{"x":0.25},"0,10","0,11","0,12","0,13",{"x":0.25},"0,14",{"x":0.25},"0,15"],
+      [{"y":0.25},"1,0","1,1","1,2","1,3",{"x":0.25,"c":"#cccccc"},"6,3","1,4","6,4","6,5","1,5","1,6","1,7","1,8","1,9","1,10","1,11","1,12","1,13",{"c":"#aaaaaa","w":2},"1,14",{"x":0.25},"1,15"],
+      [{"h":2},"3,0\n\n\n1,0",{"c":"#cccccc"},"2,1","2,2","2,3",{"x":0.25,"c":"#aaaaaa","w":1.5},"2,4",{"c":"#cccccc"},"2,5","2,6","6,6","2,7","6,7","6,8","2,8","2,9","2,10","2,11","2,12","2,13",{"w":1.5},"2,14",{"x":0.25,"c":"#aaaaaa"},"2,15"],
+      [{"x":1,"c":"#cccccc"},"3,1","3,2","3,3",{"x":0.25,"c":"#aaaaaa","w":1.75},"3,4",{"c":"#cccccc"},"3,5","3,6","3,7","3,8","3,9","6,9","6,10","3,10","3,11","3,12","3,13",{"c":"#777777","w":2.25},"3,14",{"x":0.25,"c":"#aaaaaa"},"3,15"],
+      [{"h":2},"5,0\n\n\n2,0",{"c":"#cccccc"},"4,1","4,2","4,3",{"x":0.25,"c":"#aaaaaa","w":2.25},"4,4",{"c":"#cccccc"},"4,5","4,6","4,7","4,8","4,9","4,10","4,11","6,11","6,12","4,12",{"c":"#aaaaaa","w":1.75},"4,13"],
+      [{"y":-0.75,"x":18.5,"c":"#777777"},"4,14"],
+      [{"y":-0.25,"x":1,"c":"#cccccc"},"5,1",{"w":2},"5,2\n\n\n3,0",{"x":0.25,"c":"#aaaaaa","w":1.25},"5,4",{"w":1.25},"5,5",{"w":1.25},"5,6",{"c":"#cccccc","w":6.25},"5,9",{"c":"#aaaaaa","w":1.5},"5,11",{"w":1.5},"5,12"],
+      [{"y":-0.75,"x":17.5,"c":"#777777"},"5,13","5,14","5,15"],
+      ["0,0\n\n\n0,1\n\n\n\n\n\ne0","6,0\n\n\n0,1","0,1\n\n\n0,1","6,1\n\n\n0,1"],
+      [{"y":0.25,"c":"#cccccc"},"3,0\n\n\n1,1",{"x":1},"5,2\n\n\n3,1","5,3\n\n\n3,1"],
+      ["3,1\n\n\n1,1"],
+      ["4,0\n\n\n2,1"],
+      ["5,0\n\n\n2,1"]
+    ],
+    "labels": [
+      "Encoder",
+      ["Numpad Plus", "Full", "Split"],
+      ["Numpad Enter", "Full", "Split"],
+      ["Numpad 0", "Full", "Split"]
+    ]
+  }
+}
