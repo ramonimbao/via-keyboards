@@ -1,0 +1,45 @@
+{
+  "name": "TruePower 20u",
+  "vendorId": "0x726F",
+  "productId": "0xEC20",
+  "menus": ["qmk_rgb_matrix"],
+  "matrix": {"rows": 6, "cols": 4},
+  "layouts": {
+    "keymap": [
+      [{"c":"#777777"},"0,0",{"x":1,"c":"#aaaaaa"},"0,2","0,3"],
+      [{"y":0.5},"1,0","1,1","1,2","1,3"],
+      [{"c":"#cccccc"},"2,0\n\n\n0,0","2,1\n\n\n0,0","2,2\n\n\n0,0",{"c":"#aaaaaa","h":2},"2,3\n\n\n0,0",{"x":0.25,"c":"#cccccc"},"2,0\n\n\n0,1","2,1\n\n\n0,1","2,2\n\n\n0,1","2,3\n\n\n0,1"],
+      ["3,0\n\n\n0,0","3,1\n\n\n0,0","3,2\n\n\n0,0",{"x":1.25},"3,0\n\n\n0,1","3,1\n\n\n0,1","3,2\n\n\n0,1","3,3\n\n\n0,1"],
+      ["4,0\n\n\n0,0","4,1\n\n\n0,0","4,2\n\n\n0,0",{"c":"#777777","h":2},"4,3\n\n\n0,0",{"x":0.25,"c":"#cccccc"},"4,0\n\n\n0,1","4,1\n\n\n0,1","4,2\n\n\n0,1",{"c":"#777777","h":2},"4,3\n\n\n0,1"],
+      [{"c":"#cccccc","w":2},"5,0\n\n\n0,0","5,2\n\n\n0,0",{"x":1.25,"w":2},"5,0\n\n\n0,1","5,2\n\n\n0,1"],
+      [{"y":0.25,"c":"#aaaaaa","h":2},"2,0\n\n\n0,2",{"c":"#cccccc"},"2,1\n\n\n0,2","2,2\n\n\n0,2","2,3\n\n\n0,2",{"x":0.25},"2,0\n\n\n0,3","2,1\n\n\n0,3","2,2\n\n\n0,3","2,3\n\n\n0,3"],
+      [{"x":1},"3,1\n\n\n0,2","3,2\n\n\n0,2","3,3\n\n\n0,2",{"x":0.25},"3,0\n\n\n0,3","3,1\n\n\n0,3","3,2\n\n\n0,3","3,3\n\n\n0,3"],
+      [{"c":"#777777","h":2},"4,0\n\n\n0,2",{"c":"#cccccc"},"4,1\n\n\n0,2","4,2\n\n\n0,2","4,3\n\n\n0,2",{"x":0.25,"c":"#777777","h":2},"4,0\n\n\n0,3",{"c":"#cccccc"},"4,1\n\n\n0,3","4,2\n\n\n0,3","4,3\n\n\n0,3"],
+      [{"x":1},"5,1\n\n\n0,2",{"w":2},"5,3\n\n\n0,2",{"x":1.25},"5,1\n\n\n0,3",{"w":2},"5,3\n\n\n0,3"],
+      [{"y":0.25},"2,0\n\n\n0,4","2,1\n\n\n0,4","2,2\n\n\n0,4","2,3\n\n\n0,4"],
+      ["3,0\n\n\n0,4","3,1\n\n\n0,4","3,2\n\n\n0,4","3,3\n\n\n0,4"],
+      ["4,0\n\n\n0,4","4,1\n\n\n0,4","4,2\n\n\n0,4","4,3\n\n\n0,4"],
+      ["5,0\n\n\n0,4","5,1\n\n\n0,4","5,2\n\n\n0,4","5,3\n\n\n0,4"]
+    ],
+    "labels": [
+      ["Layout", "Regular", "Regular (Split Plus)", "Southpaw", "Southpaw (Split Plus)", "Macro"]
+    ]
+  },
+  "customKeycodes": [
+    {
+      "name": "Actuation Point Increase",
+      "title": "Increases the actuation point (more travel)",
+      "shortName": "AP+"
+    },
+    {
+      "name": "Actuation Point Decrease",
+      "title": "Decreases the actuation point (less travel)",
+      "shortName": "AP-"
+    },
+    {
+      "name": "Actuation Point Clear",
+      "title": "Resets the EC config",
+      "shortName": "EC_CLR"
+    }
+  ]
+}

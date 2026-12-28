@@ -1,0 +1,13 @@
+{
+  "name": "Macro5",
+  "vendorId": "0xb16b",
+  "productId": "0xbac5",
+  "menus": ["qmk_rgblight"],
+  "matrix": { "rows": 1, "cols": 5 },
+  "layouts": {
+    "keymap": [
+    	["0,0","0,1","0,2"],
+      [{"x":0.5},"0,3","0,4"]
+    ]
+  }
+}
